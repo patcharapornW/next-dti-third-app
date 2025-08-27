@@ -1,2 +1,9 @@
 @import "tailwindcss";
 
+/* 🔹 ซ่อนปุ่มขึ้นลง (spinner) ของ input number ทุกสถานะ */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
